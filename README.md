@@ -2,7 +2,7 @@
 
 > **Projet Front-End - Développement Web**  
 > **École Marocaine des Sciences de l'Ingénieur (EMSI) - Les Orangers**  
-> **Année Universitaire : 2025-2026**
+> **Année Universitaire : 2026-2027**
 
 ---
 
@@ -19,9 +19,8 @@ Il est idéal pour la démonstration, la correction et l’évaluation du projet
 
 ## 👥 Membres du Groupe 8
 Ce projet a été réalisé par :
-* **NIZAR TAOUSSI**
-* **OTHMANE BAZ**
-* **ANOUAR ELACHGAR**
+* **SALMAN HAJAR**
+* **KHADIJA ZAHIR**
 
 **Filière :** 3IIR  
 **Campus :** EMSI Les Orangers
@@ -108,27 +107,24 @@ Le projet respecte une architecture SPA pure :
 ## 📂 Structure du Projet
 
 ```bash
-CineTech-SPA/
-│
-├── index.html          # Point d'entrée unique (SPA)
-│                       # Contient toutes les sections (catalog, favorites, dashboard, films, directors, users)
-│                       # Navigation dynamique via JavaScript
-│
-├── app.js              # Logique métier complète
-│                       # - CRUD films et réalisateurs
-│                       # - Gestion d'authentification
-│                       # - Navigation SPA
-│                       # - Intégration API
-│                       # - Système de favoris et notation
-│
-├── users.json          # Liste initiale des utilisateurs (lecture seule)
-│                       # Importé au premier chargement dans LocalStorage
-│
-├── assets/             # Ressources visuelles
+Cinetech/
+├── index.html          # Page unique (SPA)
+├── users.json          # Utilisateurs initiaux
+├── README.md
+├── assets/
 │   ├── logo.png
 │   └── logo_white.png
-│
-└── README.md           # Documentation complète
+└── js/
+    ├── main.js         # Point d'entrée, navigation SPA (navigateTo)
+    ├── storage.js      # Lecture/écriture LocalStorage
+    ├── auth.js         # Login / inscription / session
+    ├── users.js        # Gestion des utilisateurs (admin)
+    ├── profile.js      # Profil utilisateur
+    ├── films.js        # CRUD films + recherche
+    ├── directors.js    # CRUD réalisateurs
+    ├── favorite.js     # Favoris par utilisateur
+    ├── ratings.js      # Notation et moyenne globale
+    └── dasboard.js     # Dashboard admin (KPIs, Chart.js)
 ```
 
 ---
@@ -266,18 +262,17 @@ Pour un déploiement réel, il faudrait :
 
 Ce projet a été développé dans le cadre du module **Développement Web Front-End** par :
 
-- **NIZAR TAOUSSI** - Développement & Architecture
-- **OTHMANE BAZ** - Développement & UI/UX
-- **ANOUAR ELACHGAR** - Développement & Intégrations
+- **KHADIJA ZAHIR** - Développement & Architecture
+- **SALMAN HAJAR** - Développement & UI/UX
 
 **Encadrement** : EMSI Les Orangers  
-**Année** : 2025-2026
+**Année** : 2026-2027
 
 ---
 
 ## 📄 Licence
 
-Projet éducatif - EMSI 2025-2026  
+Projet éducatif - EMSI 2026-2027  
 Tous droits réservés aux contributeurs
 
 ---
