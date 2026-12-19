@@ -1,0 +1,19 @@
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+}
+
+#admin-sidebar {
+    transition: transform 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    #admin-sidebar.hidden-mobile {
+        transform: translateX(-100%);
+    }
+}

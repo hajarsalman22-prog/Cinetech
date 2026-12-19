@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 director: document.getElementById('film-director').value,
                 year: document.getElementById('film-year').value,
                 genre: document.getElementById('film-genre').value,
-                poster: customPoster || `https:via.placeholder.com/300x450?text=${encodeURIComponent(document.getElementById('film-title').value)}`,
+              poster: customPoster || `https://via.placeholder.com/300x450?text=${encodeURIComponent(document.getElementById('film-title').value)}`,
                 rating: parseFloat(document.getElementById('film-rating').value) || 0,
                 isExternal: false
             };
